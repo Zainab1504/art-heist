@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /vault/
+
+# Part 2: _masterpiece}
